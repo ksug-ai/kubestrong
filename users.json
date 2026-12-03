@@ -973,5 +973,17 @@
   "date": "2026-02-15",
   "linkedin": "iamyaswanth",
   "avatar": "/avatars/yaswanth.png"
+  },
+  {
+    "name": "Marko Filipovic",
+    "github": "markof88",
+    "certs": ["kubestrong", "Golden Kubestronaut", "AZ-104", "AZ-900"],
+    "city": "Munich",
+    "country": "Germany",
+    "date": "2026-12-02",
+    "bio": "Golden Kubestronaut | Azure certified | Founder @ orkanis.de",
+    "linkedin": "markof128",
+    "website": "https://certdirectory.io/profiles?p=marko-filipovic",
+    "avatar": "/avatars/markof88.jpg"
   }
 ]
