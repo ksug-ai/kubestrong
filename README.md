@@ -99,15 +99,14 @@ Together, we’re showcasing the impact of Multi-Cloud certifications and the st
 
 ---
 
-## 📢 Stay Connected with 200,000+ Cloud-Native Enthusiasts! 🎉
+## 📢 Stay Connected with 250,000+ Cloud-Native Enthusiasts! 🎉
 
-Join over **200,000** passionate learners who:
+Join over **250,000** passionate learners who:
 - ✅ Learn 𝐅𝐀𝐒𝐓𝐄𝐑 ⚡ 
 - ✅ Certify 𝐒𝐌𝐀𝐑𝐓𝐄𝐑 💰 
 - ✅ Grow 𝐒𝐓𝐑𝐎𝐍𝐆𝐄𝐑 💪
 
-📌 Subscribe now → 🔥 [KSUG.AI Linktree](https://linktr.ee/ksug.ai)
-📌 Bookmark this → ❤️ [KSUG.AI](https://ksug.ai/?ref=github)
+📌 [Signin](https://ksug.ai/signin) to **Opt In** for news, updates → 🔥 [KSUG.AI](https://ksug.ai/signin)
 
 🔗 Stay plugged into the world’s most active Kubernetes + AI community.
 
