@@ -985,5 +985,16 @@
     "linkedin": "markof128",
     "website": "https://certdirectory.io/profiles?p=marko-filipovic",
     "avatar": "/avatars/markof88.jpg"
+  },
+  {
+    "name": "Valentine Ahiwe",
+    "github": "vahiwe",
+    "certs": ["kubestrong", "kubestronaut", "awstronaut"],
+    "city": "Port Harcourt",
+    "country": "Nigeria",
+    "date": "2026-12-09",
+    "bio": "DevOps engineer, 7+ years running production on AWS | awstronaut, 15 AWS certifications | kubestronaut | AWS Certified Subject Matter Expert",
+    "linkedin": "vahiwe",
+    "avatar": "/avatars/vahiwe.jpg"
   }
 ]
