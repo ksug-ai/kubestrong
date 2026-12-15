@@ -997,5 +997,20 @@
     "bio": "DevOps engineer, 7+ years running production on AWS | awstronaut, 15 AWS certifications | kubestronaut | AWS Certified Subject Matter Expert",
     "linkedin": "vahiwe",
     "avatar": "/avatars/vahiwe.jpg"
+  },
+  {
+    "name": "Mario Lechonczak",
+    "github": "mlechonczak",
+    "certs": [
+      "golden kubestrong",
+      "awstronaut",
+      "golden kubestronaut"
+    ],
+    "city": "Koszalin",
+    "country": "Poland",
+    "date": "2026-12-15",
+    "bio": "Senior Cloud Network Engineer | CNCF Golden Kubestronaut",
+    "linkedin": "mariolechonczak",
+    "avatar": "/avatars/mariolechonczak.jpg"
   }
 ]
