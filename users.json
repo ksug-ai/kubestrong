@@ -1012,5 +1012,21 @@
     "bio": "Senior Cloud Network Engineer | CNCF Golden Kubestronaut",
     "linkedin": "mariolechonczak",
     "avatar": "/avatars/mariolechonczak.jpg"
+  },
+  {
+    "name": "Mohankrishna Podile",
+    "github": "krishnamanaiducloud",
+    "certs": [
+      "golden kubestrong",
+      "awstronaut",
+      "golden kubestronaut"
+    ],
+    "city": "Irving",
+    "country": "USA",
+    "date": "2026-12-19",
+    "bio": "Senior Platform Engineering Leader | Golden Kubestronaut | Kubernetes | GitOps | Cloud-Native Reliability",
+    "linkedin": "mohankrishna-podile",
+    "website": "https://mohankrishnapodile.com",
+    "avatar": "/avatars/mohankrishnapodile.jpg"
   }
 ]
