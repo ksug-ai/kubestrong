@@ -1027,5 +1027,21 @@
     "linkedin": "mohankrishna-podile",
     "website": "https://mohankrishnapodile.com",
     "avatar": "/avatars/mohankrishnapodile.jpg"
+  },
+  {
+    "name": "Niklas Letz",
+    "github": "niklas-letz",
+    "certs": [
+      "kubestrong",
+      "kubestronaut",
+      "golden kubestronaut"
+    ],
+    "city": "Munich",
+    "country": "Germany",
+    "date": "2026-12-23",
+    "bio": "SRE/DevOps Engineer | CNCF Golden Kubestronaut",
+    "twitter": "niklas_letz",
+    "linkedin": "niklas-letz",
+    "avatar": "/avatars/niklas-letz.jpg"
   }
 ]
