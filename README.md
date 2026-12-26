@@ -38,7 +38,7 @@ Please add your profile using the following format in `users.json`:
   "city": "Melbourne",
   "country": "Australia",
   "date": "2024-07-01",
-  "bio": "Founder @KSUG.AI | Creator @kubestrong = @awstronaut + kubestronaut | Akamai Advocate | AWS Builder | Azure MVP | Google GDE | Alibaba MVP | Multi-Cloud | Community Reach | DevRel | 100K Social Reach",
+  "bio": "Founder @KSUG.AI | Creator @kubestrong, @awstronaut, x-kubestronaut | AWS Builder | Google GDE| Multi-Cloud | Community Reach | DevRel | 300K Social Reach",
   "twitter": "yongkanghe",
   "linkedin": "yongkanghe",
   "website": "https://ksug.ai",
